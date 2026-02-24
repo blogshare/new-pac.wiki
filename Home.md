@@ -64,8 +64,8 @@ https://jj5.xyz | Free Air镜像，仅限IPV6网络访问
 Alvin999 GitHub账号已被屏蔽，其它网站不受影响。请多收藏一些备用网站，以备不时之需。
 
 
-
-    历史更新 history（点击即可展开或收起）
+<details>
+    <summary>历史更新 history（点击即可展开或收起）</summary>
 
 - 北京时间 2026 年 1 月 20 日：
     - 更新Chrome 144 集合版，更新浏览器内核到Chrome 144，更新clash.meta、xray、sing-box、hysteria2、naiveproxy、mieru、shadowquic工具至最新版，优化浏览器。
@@ -103,7 +103,7 @@ Alvin999 GitHub账号已被屏蔽，其它网站不受影响。请多收藏一�
 
 - ......
 
-
+</details>
 
 
 相关资源
